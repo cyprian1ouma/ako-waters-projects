@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clinic Hybrid Solar System | AKO Water & Energy Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+    <div class="fixed bottom-6 right-4 z-40 flex flex-col gap-3">
+        <a href="https://wa.me/254700000000" target="_blank" rel="noopener" class="whatsapp-float inline-flex items-center justify-center rounded-full bg-emerald-500 text-white shadow-lg shadow-emerald-500/40 w-12 h-12 hover:bg-emerald-600 transition-all duration-300">
+            <i class="bi bi-whatsapp text-2xl"></i>
+        </a>
+        <button id="backToTopBtn" class="back-to-top hidden inline-flex items-center justify-center rounded-full bg-sky-500 text-white shadow-lg shadow-sky-500/40 w-11 h-11 hover:bg-sky-600 transition-all duration-300">
+            <i class="bi bi-arrow-up-short text-2xl"></i>
+        </button>
+    </div>
+
+    <header class="sticky top-0 z-30 bg-slate-50/80 backdrop-blur-xl border-b border-slate-200/70">
+        <nav class="container mx-auto flex items-center justify-between py-3 px-3 lg:px-0">
+            <a href="index.html" class="flex items-center gap-2">
+                <img src="logo.png" alt="AKO Water & Energy Solutions" class="h-10 w-auto drop-shadow-sm" />
+                <div class="leading-tight">
+                    <p class="font-semibold tracking-wide text-slate-900 text-sm lg:text-base">AKO Water & Energy</p>
+                    <p class="text-xs text-sky-700 uppercase tracking-[0.2em]">Boreholes & Solar</p>
+                </div>
+            </a>
+            <ul class="hidden md:flex items-center gap-5 text-sm font-medium">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="projects.html" class="nav-link-active text-sky-600">Projects</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="md:hidden flex items-center gap-2">
+                <a href="tel:+254700000000" class="inline-flex items-center justify-center rounded-full bg-sky-600 text-white w-9 h-9 text-lg shadow-md shadow-sky-500/40">
+                    <i class="bi bi-telephone"></i>
+                </a>
+                <a href="contact.html" class="inline-flex items-center justify-center rounded-full border border-slate-300 text-slate-700 w-9 h-9 text-xl">
+                    <i class="bi bi-list"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bg-slate-950 text-white py-12 md:py-16 relative overflow-hidden">
+            <div class="absolute inset-0 opacity-50 bg-[radial-gradient(circle_at_0_0,_rgba(56,189,248,0.4),_transparent_55%)]"></div>
+            <div class="relative container mx-auto px-4 lg:px-0">
+                <a href="projects.html" class="inline-flex items-center gap-2 text-sky-300 hover:text-sky-100 text-sm mb-4">
+                    <i class="bi bi-arrow-left"></i> Back to Projects
+                </a>
+                <h1 class="text-3xl md:text-4xl font-semibold mb-2">Hybrid Solar System for Rural Health Centre</h1>
+                <p class="text-slate-200">Institutional Project | Rural Health Centre</p>
+            </div>
+        </section>
+
+        <section class="py-12 md:py-16 bg-white">
+            <div class="container mx-auto px-4 lg:px-0">
+                <div class="grid lg:grid-cols-2 gap-10">
+                    <div>
+                        <div id="projectCarousel" class="carousel slide mb-6 rounded-2xl overflow-hidden shadow-xl" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="assets/projects/installation/13.jpeg" class="project-detail-img" alt="Solar installation">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="assets/projects/installation/14.jpeg" class="project-detail-img" alt="Solar array">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="assets/projects/installation/15.jpeg" class="project-detail-img" alt="Inverter room">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="assets/projects/installation/16.jpeg" class="project-detail-img" alt="Control panels">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#projectCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#projectCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-semibold mb-4">Project Overview</h2>
+                        <div class="space-y-4 text-sm text-slate-600">
+                            <div>
+                                <h3 class="font-semibold text-slate-900 mb-2">Client Challenge</h3>
+                                <p>
+                                    A rural health centre served a large catchment area but experienced frequent and prolonged grid outages.
+                                    Critical services such as vaccine cold-chain storage, lab diagnostics and minor theatre procedures were regularly interrupted,
+                                    forcing staff to rely on a noisy, expensive generator that could not always be fuelled in time.
+                                </p>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-slate-900 mb-2">AKO Solution</h3>
+                                <p>
+                                    AKO carried out a detailed load assessment to separate critical and non-critical circuits.
+                                    We then designed a hybrid solar + grid system with LiFePO4 battery storage, feeding a dedicated critical-loads distribution board that prioritises vaccine fridges,
+                                    lab equipment, emergency lighting and selected sockets in the maternity and theatre wings.
+                                </p>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-slate-900 mb-2">Engineering Considerations</h3>
+                                <p>
+                                    The system was sized for several hours of full autonomy on batteries, with smart inverter controls managing solar, grid and generator inputs.
+                                    Surge protection, proper earthing and clear labelling were included to improve safety, while staff were trained on basic operation and escalation
+                                    procedures so the system can be managed confidently day-to-day.
+                                </p>
+                            </div>
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div class="glass-card">
+                                    <h4 class="font-semibold text-slate-900 mb-2">System Specs</h4>
+                                    <ul class="text-xs space-y-1">
+                                        <li>• 15 kWp solar array</li>
+                                        <li>• 20 kWh LiFePO4 storage</li>
+                                        <li>• Hybrid inverter</li>
+                                        <li>• Critical-loads DB</li>
+                                    </ul>
+                                </div>
+                                <div class="glass-card">
+                                    <h4 class="font-semibold text-slate-900 mb-2">Results</h4>
+                                    <ul class="text-xs space-y-1">
+                                        <li>• 24/7 power for fridges</li>
+                                        <li>• Zero vaccine spoilage</li>
+                                        <li>• Generator use minimized</li>
+                                        <li>• Staff training provided</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="glass-card mt-4">
+                                <h4 class="font-semibold text-slate-900 mb-2 flex items-center gap-2">
+                                    <i class="bi bi-geo-alt text-amber-600"></i>
+                                    Where AKO Has Done Similar Clinic &amp; Institutional Work
+                                </h4>
+                                <p class="text-xs text-slate-600">
+                                    AKO has implemented solar and power-stability projects for clinics, schools and mission facilities in counties such as
+                                    Kisumu, Homa Bay, Siaya, Migori, Bungoma, Kakamega, Vihiga, Busia, Kisii, Kajiado, Machakos and Nairobi.
+                                    These sites often face weak or unreliable grid connections, so our designs are informed by real-world performance in similar environments.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-950 text-slate-200 border-t border-slate-800 py-8">
+        <div class="container mx-auto px-4 lg:px-0 text-center text-sm">
+            <p>&copy; <span id="yearSpan"></span> AKO Water &amp; Energy Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

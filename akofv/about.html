@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | AKO Water &amp; Energy Solutions</title>
+    <meta name="description" content="Learn how AKO Water & Energy Solutions engineers reliable borehole and solar systems across Kenya. Discover our story, values, certifications, and commitment to safety and compliance." />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+    <!-- Floating buttons -->
+    <div class="fixed bottom-6 right-4 z-40 flex flex-col gap-3">
+        <a href="https://wa.me/254700000000" target="_blank" rel="noopener" class="whatsapp-float inline-flex items-center justify-center rounded-full bg-emerald-500 text-white shadow-lg shadow-emerald-500/40 w-12 h-12 hover:bg-emerald-600 transition-all duration-300 scale-100">
+            <i class="bi bi-whatsapp text-2xl"></i>
+        </a>
+        <button id="backToTopBtn" class="back-to-top hidden inline-flex items-center justify-center rounded-full bg-sky-500 text-white shadow-lg shadow-sky-500/40 w-11 h-11 hover:bg-sky-600 transition-all duration-300">
+            <i class="bi bi-arrow-up-short text-2xl"></i>
+        </button>
+    </div>
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-30 bg-slate-50/80 backdrop-blur-xl border-b border-slate-200/70">
+        <nav class="container mx-auto flex items-center justify-between py-3 px-3 lg:px-0">
+            <a href="index.html" class="flex items-center gap-2">
+                <img src="logo.png" alt="AKO Water & Energy Solutions" class="h-10 w-auto drop-shadow-sm" />
+                <div class="leading-tight">
+                    <p class="font-semibold tracking-wide text-slate-900 text-sm lg:text-base">AKO Water & Energy</p>
+                    <p class="text-xs text-sky-700 uppercase tracking-[0.2em]">Boreholes &amp; Solar</p>
+                </div>
+            </a>
+            <ul class="hidden md:flex items-center gap-5 text-sm font-medium">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="about.html" class="nav-link-active text-sky-600">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li>
+                    <a href="contact.html#quote" class="inline-flex items-center gap-2 rounded-full bg-sky-600 text-white px-4 py-2 text-xs lg:text-sm shadow-md shadow-sky-500/40 hover:bg-sky-700 transition-all duration-200">
+                        <span>Schedule Site Survey</span>
+                        <i class="bi bi-arrow-right-short text-lg"></i>
+                    </a>
+                </li>
+            </ul>
+            <div class="md:hidden flex items-center gap-2">
+                <a href="tel:+254700000000" class="inline-flex items-center justify-center rounded-full bg-sky-600 text-white w-9 h-9 text-lg shadow-md shadow-sky-500/40">
+                    <i class="bi bi-telephone"></i>
+                </a>
+                <a href="contact.html" class="inline-flex items-center justify-center rounded-full border border-slate-300 text-slate-700 w-9 h-9 text-xl">
+                    <i class="bi bi-list"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="overflow-x-hidden">
+        <!-- Hero -->
+        <section class="relative min-h-[60vh] flex items-center text-slate-50 py-16 md:py-20 overflow-hidden">
+            <!-- Background Image -->
+            <div class="absolute inset-0 z-0">
+                <img src="assets/projects/her.jpg" alt="AKO Water & Energy Solutions" class="w-full h-full object-cover" style="object-fit: cover; height: 100%; width: 100%;" />
+                <!-- Overlay gradients -->
+                <div class="absolute inset-0 bg-gradient-to-br from-slate-900/90 via-slate-900/70 to-sky-900/80"></div>
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.35),_transparent_55%),_radial-gradient(circle_at_bottom,_rgba(34,197,94,0.18),_transparent_55%)]"></div>
+            </div>
+            <div class="relative z-10 container mx-auto px-4 lg:px-0 grid md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] gap-10 items-center">
+                <div>
+                    <p class="section-kicker text-sky-200/90">About AKO</p>
+                    <h1 class="section-title text-white mb-3">Engineering Reliable Water &amp; Energy for a Thirsty, Growing Nation.</h1>
+                    <p class="text-sm md:text-[0.95rem] text-slate-200 max-w-2xl">
+                        AKO Water &amp; Energy Solutions was founded to close the gap between basic drilling or solar installation services
+                        and the level of engineering rigor that Kenyan homes, farms and institutions deserve.
+                    </p>
+                </div>
+                <div class="glass-panel rounded-3xl p-6 md:p-7 bg-slate-900/80">
+                    <p class="text-xs uppercase tracking-[0.25em] text-sky-300 mb-4">At a Glance</p>
+                    <ul class="text-xs text-slate-200 space-y-2">
+                        <li><span class="font-semibold">Sectors served:</span> residential, agricultural, commercial, institutional and light industrial.</li>
+                        <li><span class="font-semibold">Core focus:</span> borehole drilling, solar systems, pumping and water reticulation.</li>
+                        <li><span class="font-semibold">Coverage:</span> projects delivered across multiple Kenyan counties.</li>
+                        <li><span class="font-semibold">Approach:</span> engineering-led, compliance-driven, relationship-focused.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us -->
+        <section class="py-20 md:py-28">
+            <div class="container mx-auto px-4 lg:px-0">
+                <div class="max-w-5xl mx-auto mb-16 text-center">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-sky-100 text-sky-700 text-xs font-semibold uppercase tracking-wider mb-6">About Us</span>
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-8 leading-tight">
+                        About Ako Water And Energy Solutions <span class="text-sky-600">Ltd</span>
+                    </h2>
+                    <div class="flex items-center justify-center gap-2 mb-8">
+                        <div class="h-px w-16 bg-gradient-to-r from-transparent to-sky-500"></div>
+                        <div class="w-2 h-2 rounded-full bg-gradient-to-r from-sky-500 to-emerald-500"></div>
+                        <div class="h-px w-16 bg-gradient-to-l from-transparent to-emerald-500"></div>
+                    </div>
+                    <p class="text-base md:text-lg text-slate-700 max-w-4xl mx-auto leading-relaxed mb-6">
+                        Ako Water And Energy Solutions Ltd is a Kenyan contractor firm founded in 2020 and headquartered in Mombasa (Meru Road, Asha Trust Building — Ground Floor). We specialise in professional water and energy solutions that are sustainable, cost-effective and environmentally responsible.
+                    </p>
+                    <p class="text-base md:text-lg text-slate-700 max-w-4xl mx-auto leading-relaxed">
+                        Our multidisciplinary team comprises hydrogeologists, drilling engineers, geophysicists, planners, architects and renewable energy specialists. We work with communities, institutions and commercial clients to deliver dependable water access and clean energy systems.
+                    </p>
+                </div>
+
+                <!-- Features Grid -->
+                <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                    <!-- Hydrogeological Surveys -->
+                    <div class="group relative">
+                        <div class="absolute inset-0 bg-gradient-to-br from-sky-500/10 to-transparent rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="relative bg-white/95 backdrop-blur-lg rounded-2xl p-6 shadow-lg border border-slate-200/60 hover:shadow-xl hover:border-sky-300/60 transition-all duration-300 hover:-translate-y-1 text-center">
+                            <div class="flex items-center justify-center mb-4">
+                                <div class="relative">
+                                    <div class="absolute inset-0 bg-sky-500/20 rounded-xl blur-md group-hover:blur-lg transition-all duration-300"></div>
+                                    <div class="relative inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-sky-500 to-sky-600 text-white shadow-md shadow-sky-500/30 group-hover:scale-110 transition-transform duration-300">
+                                        <i class="bi bi-search text-2xl"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Hydrogeological Surveys</h3>
+                            <p class="text-sm text-slate-600">Groundwater assessment and analysis</p>
+                        </div>
+                    </div>
+
+                    <!-- Borehole Drilling -->
+                    <div class="group relative">
+                        <div class="absolute inset-0 bg-gradient-to-br from-emerald-500/10 to-transparent rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="relative bg-white/95 backdrop-blur-lg rounded-2xl p-6 shadow-lg border border-slate-200/60 hover:shadow-xl hover:border-emerald-300/60 transition-all duration-300 hover:-translate-y-1 text-center">
+                            <div class="flex items-center justify-center mb-4">
+                                <div class="relative">
+                                    <div class="absolute inset-0 bg-emerald-500/20 rounded-xl blur-md group-hover:blur-lg transition-all duration-300"></div>
+                                    <div class="relative inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-emerald-500 to-emerald-600 text-white shadow-md shadow-emerald-500/30 group-hover:scale-110 transition-transform duration-300">
+                                        <i class="bi bi-droplet-half text-2xl"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Borehole Drilling</h3>
+                            <p class="text-sm text-slate-600">Supervision, casing &amp; development</p>
+                        </div>
+                    </div>
+
+                    <!-- Permits & Installation -->
+                    <div class="group relative">
+                        <div class="absolute inset-0 bg-gradient-to-br from-amber-500/10 to-transparent rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="relative bg-white/95 backdrop-blur-lg rounded-2xl p-6 shadow-lg border border-slate-200/60 hover:shadow-xl hover:border-amber-300/60 transition-all duration-300 hover:-translate-y-1 text-center">
+                            <div class="flex items-center justify-center mb-4">
+                                <div class="relative">
+                                    <div class="absolute inset-0 bg-amber-500/20 rounded-xl blur-md group-hover:blur-lg transition-all duration-300"></div>
+                                    <div class="relative inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-amber-500 to-amber-600 text-white shadow-md shadow-amber-500/30 group-hover:scale-110 transition-transform duration-300">
+                                        <i class="bi bi-gear-fill text-2xl"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Permits &amp; Installation</h3>
+                            <p class="text-sm text-slate-600">WRA permits, test pumping, pump installation and solarisation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mission & Vision -->
+                <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto mt-20">
+                    <!-- Mission -->
+                    <div class="text-left">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-sky-500 to-sky-600 text-white shadow-md shadow-sky-500/30">
+                                <i class="bi bi-bullseye text-xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-slate-900">Our Mission</h3>
+                        </div>
+                        <p class="text-base md:text-lg text-slate-700 leading-relaxed">
+                            To provide sustainable, cost-effective, and environmentally responsible water and energy solutions across Kenya, empowering communities, institutions, and commercial clients with reliable access to clean water and renewable energy through engineering excellence and innovative technology.
+                        </p>
+                    </div>
+
+                    <!-- Vision -->
+                    <div class="text-left">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-500 to-emerald-600 text-white shadow-md shadow-emerald-500/30">
+                                <i class="bi bi-eye-fill text-xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-slate-900">Our Vision</h3>
+                        </div>
+                        <p class="text-base md:text-lg text-slate-700 leading-relaxed">
+                            To become Kenya's leading provider of integrated water and energy solutions, recognized for engineering innovation, environmental stewardship, and transformative impact on communities. We envision a future where every Kenyan has access to reliable, sustainable water and energy resources.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why We Exist -->
+        <section class="relative py-20 md:py-28 overflow-hidden">
+            <!-- Background with subtle pattern -->
+            <div class="absolute inset-0 z-[1]">
+                <div class="absolute inset-0 bg-gradient-to-br from-white via-slate-50/50 to-white"></div>
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,_rgba(56,189,248,0.06),_transparent_50%),_radial-gradient(circle_at_70%_70%,_rgba(16,185,129,0.05),_transparent_50%)]"></div>
+            </div>
+
+            <div class="relative z-[10] container mx-auto px-4 lg:px-0">
+                <div class="max-w-5xl mx-auto">
+                    <!-- Header -->
+                    <div class="mb-16 text-center">
+                        <span class="inline-block px-4 py-1.5 rounded-full bg-sky-100 text-sky-700 text-xs font-semibold uppercase tracking-wider mb-6">Why We Exist</span>
+                        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-8 leading-tight">
+                            Turning Basic Utilities into Strategic <span class="text-sky-600">Infrastructure.</span>
+                        </h2>
+                        <div class="flex items-center justify-center gap-2 mb-8">
+                            <div class="h-px w-16 bg-gradient-to-r from-transparent to-sky-500"></div>
+                            <div class="w-2 h-2 rounded-full bg-gradient-to-r from-sky-500 to-emerald-500"></div>
+                            <div class="h-px w-16 bg-gradient-to-l from-transparent to-emerald-500"></div>
+                        </div>
+                    </div>
+
+                    <!-- Content Grid -->
+                    <div class="grid lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] gap-10 items-start mb-10">
+                        <!-- Main Content -->
+                        <div class="space-y-6">
+                            <div class="bg-white rounded-2xl p-7 shadow-lg border border-slate-200/80 hover:shadow-xl transition-shadow duration-300">
+                                <div class="flex items-center gap-3 mb-4">
+                                    <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-sky-500 to-sky-600 text-white shadow-md shadow-sky-500/30">
+                                        <i class="bi bi-lightbulb-fill text-xl"></i>
+                                    </div>
+                                    <h3 class="text-lg font-bold text-slate-900">Our Mission</h3>
+                                </div>
+                                <p class="text-sm md:text-[0.95rem] text-slate-700 leading-relaxed mb-4">
+                                    Too many projects in the water and solar space are treated as once-off installations with little data, documentation or aftercare.
+                                    We formed AKO to bring an engineering mindset to every borehole and solar system – from feasibility to long-term support.
+                                </p>
+                            </div>
+
+                            <div class="bg-white rounded-2xl p-7 shadow-lg border border-slate-200/80 hover:shadow-xl transition-shadow duration-300">
+                                <div class="flex items-center gap-3 mb-4">
+                                    <div class="flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-500 to-emerald-600 text-white shadow-md shadow-emerald-500/30">
+                                        <i class="bi bi-people-fill text-xl"></i>
+                                    </div>
+                                    <h3 class="text-lg font-bold text-slate-900">Our Approach</h3>
+                                </div>
+                                <p class="text-sm md:text-[0.95rem] text-slate-700 leading-relaxed">
+                                    Our team blends experience in hydro-geology, mechanical and electrical engineering, solar design, construction and project management.
+                                    We speak both technical and business language, making it easier for owners, committees and financiers to make informed decisions.
+                                </p>
+                            </div>
+
+                            <!-- Core Principles Grid -->
+                            <div class="grid md:grid-cols-3 gap-6 pt-2">
+                                <div class="group relative">
+                                    <div class="absolute inset-0 bg-gradient-to-br from-sky-500/10 to-transparent rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                                    <div class="relative bg-white/95 backdrop-blur-lg rounded-2xl p-6 shadow-lg border border-slate-200/60 hover:shadow-xl hover:border-sky-300/60 transition-all duration-300 hover:-translate-y-1 text-center">
+                                        <div class="flex items-center justify-center mb-4">
+                                            <div class="relative">
+                                                <div class="absolute inset-0 bg-sky-500/20 rounded-xl blur-md group-hover:blur-lg transition-all duration-300"></div>
+                                                <div class="relative inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-sky-500 to-sky-600 text-white shadow-md shadow-sky-500/30 group-hover:scale-110 transition-transform duration-300">
+                                                    <i class="bi bi-gear text-2xl"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <h3 class="text-lg font-bold text-slate-900 mb-2">Engineering Rigor</h3>
+                                        <p class="text-sm text-slate-600">Designs and installations benchmarked against proven standards and manufacturer guidelines.</p>
+                                    </div>
+                                </div>
+                                <div class="group relative">
+                                    <div class="absolute inset-0 bg-gradient-to-br from-emerald-500/10 to-transparent rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                                    <div class="relative bg-white/95 backdrop-blur-lg rounded-2xl p-6 shadow-lg border border-slate-200/60 hover:shadow-xl hover:border-emerald-300/60 transition-all duration-300 hover:-translate-y-1 text-center">
+                                        <div class="flex items-center justify-center mb-4">
+                                            <div class="relative">
+                                                <div class="absolute inset-0 bg-emerald-500/20 rounded-xl blur-md group-hover:blur-lg transition-all duration-300"></div>
+                                                <div class="relative inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-emerald-500 to-emerald-600 text-white shadow-md shadow-emerald-500/30 group-hover:scale-110 transition-transform duration-300">
+                                                    <i class="bi bi-shield-check text-2xl"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <h3 class="text-lg font-bold text-slate-900 mb-2">Compliance First</h3>
+                                        <p class="text-sm text-slate-600">Support for WRA approvals, safety requirements and responsible abstraction.</p>
+                                    </div>
+                                </div>
+                                <div class="group relative">
+                                    <div class="absolute inset-0 bg-gradient-to-br from-amber-500/10 to-transparent rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                                    <div class="relative bg-white/95 backdrop-blur-lg rounded-2xl p-6 shadow-lg border border-slate-200/60 hover:shadow-xl hover:border-amber-300/60 transition-all duration-300 hover:-translate-y-1 text-center">
+                                        <div class="flex items-center justify-center mb-4">
+                                            <div class="relative">
+                                                <div class="absolute inset-0 bg-amber-500/20 rounded-xl blur-md group-hover:blur-lg transition-all duration-300"></div>
+                                                <div class="relative inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-amber-500 to-amber-600 text-white shadow-md shadow-amber-500/30 group-hover:scale-110 transition-transform duration-300">
+                                                    <i class="bi bi-arrow-repeat text-2xl"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <h3 class="text-lg font-bold text-slate-900 mb-2">Lifecycle Thinking</h3>
+                                        <p class="text-sm text-slate-600">We prioritise uptime, serviceability and total cost of ownership, not short-term savings.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sidebar: Our Values + Growth Milestones -->
+                        <div class="lg:sticky lg:top-24 space-y-6">
+                            <!-- Our Values Card -->
+                            <div class="relative bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 rounded-2xl p-7 shadow-2xl border border-slate-700/50 overflow-hidden">
+                                <!-- Decorative elements -->
+                                <div class="absolute top-0 right-0 w-32 h-32 bg-sky-500/10 rounded-full blur-3xl"></div>
+                                <div class="absolute bottom-0 left-0 w-24 h-24 bg-emerald-500/10 rounded-full blur-2xl"></div>
+                                <div class="absolute top-4 right-4 w-2 h-2 bg-sky-400 rounded-full animate-pulse"></div>
+                                <div class="absolute bottom-4 left-4 w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse" style="animation-delay: 0.5s;"></div>
+                                
+                                <div class="relative z-10">
+                                    <div class="flex items-center gap-3 mb-6">
+                                        <div class="flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500 to-sky-600 text-white shadow-lg shadow-sky-500/40">
+                                            <i class="bi bi-star-fill text-lg"></i>
+                                        </div>
+                                        <h3 class="text-lg font-bold text-white">Our Values</h3>
+                                    </div>
+                                    
+                                    <ul class="space-y-4">
+                                        <li class="flex items-start gap-3 group">
+                                            <div class="flex items-center justify-center w-8 h-8 rounded-lg bg-sky-500/20 border border-sky-400/30 text-sky-300 flex-shrink-0 group-hover:bg-sky-500/30 transition-colors duration-300">
+                                                <i class="bi bi-check-circle text-sm"></i>
+                                            </div>
+                                            <div class="flex-1 pt-1">
+                                                <h4 class="font-semibold text-white mb-1 text-sm">Integrity</h4>
+                                                <p class="text-xs text-slate-300 leading-relaxed">We document what we do and stand behind our recommendations.</p>
+                                            </div>
+                                        </li>
+                                        <li class="flex items-start gap-3 group">
+                                            <div class="flex items-center justify-center w-8 h-8 rounded-lg bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 flex-shrink-0 group-hover:bg-emerald-500/30 transition-colors duration-300">
+                                                <i class="bi bi-shield-fill-check text-sm"></i>
+                                            </div>
+                                            <div class="flex-1 pt-1">
+                                                <h4 class="font-semibold text-white mb-1 text-sm">Safety</h4>
+                                                <p class="text-xs text-slate-300 leading-relaxed">No shortcut is worth putting people or assets at risk.</p>
+                                            </div>
+                                        </li>
+                                        <li class="flex items-start gap-3 group">
+                                            <div class="flex items-center justify-center w-8 h-8 rounded-lg bg-amber-500/20 border border-amber-400/30 text-amber-300 flex-shrink-0 group-hover:bg-amber-500/30 transition-colors duration-300">
+                                                <i class="bi bi-heart-fill text-sm"></i>
+                                            </div>
+                                            <div class="flex-1 pt-1">
+                                                <h4 class="font-semibold text-white mb-1 text-sm">Stewardship</h4>
+                                                <p class="text-xs text-slate-300 leading-relaxed">Water and energy resources must be used responsibly.</p>
+                                            </div>
+                                        </li>
+                                        <li class="flex items-start gap-3 group">
+                                            <div class="flex items-center justify-center w-8 h-8 rounded-lg bg-sky-500/20 border border-sky-400/30 text-sky-300 flex-shrink-0 group-hover:bg-sky-500/30 transition-colors duration-300">
+                                                <i class="bi bi-people-fill text-sm"></i>
+                                            </div>
+                                            <div class="flex-1 pt-1">
+                                                <h4 class="font-semibold text-white mb-1 text-sm">Partnership</h4>
+                                                <p class="text-xs text-slate-300 leading-relaxed">We succeed when clients view us as long-term advisors.</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Growth Milestones Card -->
+                            <div class="bg-white rounded-2xl p-7 shadow-lg border border-slate-200/80">
+                                <p class="section-kicker mb-3">Growth Milestones</p>
+                                <h3 class="text-xl font-bold text-slate-900 mb-6">From First Borehole to Integrated Water &amp; Energy Projects.</h3>
+                                <div class="space-y-5">
+                                    <div class="flex items-start gap-4">
+                                        <div class="flex items-center justify-center w-10 h-10 rounded-lg bg-gradient-to-br from-sky-500 to-sky-600 text-white shadow-md shadow-sky-500/30 flex-shrink-0 font-bold text-sm">01</div>
+                                        <div>
+                                            <h4 class="font-semibold text-slate-900 mb-1 text-sm">Founding &amp; First Boreholes</h4>
+                                            <p class="text-xs text-slate-600 leading-relaxed">AKO is formed by engineers and practitioners who saw a gap between drilling crews and full-service water engineering.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <div class="flex items-center justify-center w-10 h-10 rounded-lg bg-gradient-to-br from-emerald-500 to-emerald-600 text-white shadow-md shadow-emerald-500/30 flex-shrink-0 font-bold text-sm">02</div>
+                                        <div>
+                                            <h4 class="font-semibold text-slate-900 mb-1 text-sm">Solar &amp; Pumping Integration</h4>
+                                            <p class="text-xs text-slate-600 leading-relaxed">We expand into solar pumping and hybrid systems, allowing clients to stabilise energy costs and unlock remote projects.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <div class="flex items-center justify-center w-10 h-10 rounded-lg bg-gradient-to-br from-amber-500 to-amber-600 text-white shadow-md shadow-amber-500/30 flex-shrink-0 font-bold text-sm">03</div>
+                                        <div>
+                                            <h4 class="font-semibold text-slate-900 mb-1 text-sm">Institutional &amp; Estate Projects</h4>
+                                            <p class="text-xs text-slate-600 leading-relaxed">Our portfolio grows to include health centres, schools and estates requiring advanced reticulation and monitoring.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <div class="flex items-center justify-center w-10 h-10 rounded-lg bg-gradient-to-br from-sky-500 to-emerald-500 text-white shadow-md shadow-sky-500/30 flex-shrink-0 font-bold text-sm">04</div>
+                                        <div>
+                                            <h4 class="font-semibold text-slate-900 mb-1 text-sm">Data &amp; Support Frameworks</h4>
+                                            <p class="text-xs text-slate-600 leading-relaxed">We formalise service plans, reporting templates and remote-support options, turning projects into long-term partnerships.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Compliance & Certifications -->
+        <section class="relative py-16 md:py-20 overflow-hidden">
+            <!-- Blueprint Background -->
+            <div class="absolute inset-0 z-[1]">
+                <!-- Blueprint Background Image -->
+                <div class="absolute inset-0">
+                    <img src="assets/projects/blueprint-background.png" alt="AKO Water & Energy Solutions" class="w-full h-full object-cover opacity-20" />
+                </div>
+                <!-- Clean overlay system -->
+                <div class="absolute inset-0 bg-gradient-to-b from-white/98 via-white/97 to-slate-50/98"></div>
+                <!-- Subtle color wash -->
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,_rgba(56,189,248,0.06),_transparent_50%),_radial-gradient(circle_at_85%_80%,_rgba(16,185,129,0.05),_transparent_50%)]"></div>
+            </div>
+
+            <!-- Content -->
+            <div class="relative z-[10] container mx-auto px-4 lg:px-0 grid lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] gap-12">
+                <div>
+                    <p class="section-kicker">Compliance, Safety &amp; Standards</p>
+                    <h2 class="section-title mb-3">Built Around Kenyan Regulations &amp; Global Best Practice.</h2>
+                    <p class="text-sm md:text-[0.95rem] text-slate-600 mb-4">
+                        Water and energy projects sit at the intersection of public safety, environmental stewardship and infrastructure resilience.
+                        We design and deliver systems with these responsibilities in mind.
+                    </p>
+                    <div class="grid sm:grid-cols-2 gap-4 text-xs text-slate-600">
+                        <div class="glass-card">
+                            <p class="font-semibold text-slate-900 mb-1">Compliance Focus</p>
+                            <ul class="space-y-1.5">
+                                <li>Alignment with Water Resources Authority (WRA) requirements.</li>
+                                <li>Adherence to manufacturer installation and warranty guidelines.</li>
+                                <li>Clear documentation of test pumping, yields and system sizing.</li>
+                            </ul>
+                        </div>
+                        <div class="glass-card">
+                            <p class="font-semibold text-slate-900 mb-1">Safety Practices</p>
+                            <ul class="space-y-1.5">
+                                <li>Site-specific risk assessments for every project.</li>
+                                <li>Use of appropriate PPE and safe lifting practices.</li>
+                                <li>Lock-out and tag-out procedures for electrical work.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <aside class="space-y-4">
+                    <div class="glass-card">
+                        <h3 class="text-sm font-semibold text-slate-900 mb-2">Partners &amp; Brands</h3>
+                        <p class="text-xs text-slate-600 mb-2">
+                            We work with reputable pump, panel, inverter and control brands with strong support in Kenya.
+                        </p>
+                        <p class="text-xs text-slate-500">Logos and certification badges can be highlighted here as the brand list grows.</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Team / Promise -->
+        <section class="py-16 md:py-20 bg-slate-900 text-slate-50">
+            <div class="container mx-auto px-4 lg:px-0 grid lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] gap-12 items-center">
+                <div>
+                    <p class="section-kicker text-sky-200/90">Our Promise</p>
+                    <h2 class="section-title text-white mb-3">Engineers in Your Corner, from First Call to Long-Term Support.</h2>
+                    <p class="text-sm md:text-[0.95rem] text-slate-200 mb-4">
+                        When you engage AKO, you are not just hiring a contractor – you are gaining a technical partner.
+                        We explain trade-offs, share our reasoning and ensure that every recommendation aligns with your objectives and risk profile.
+                    </p>
+                    <p class="text-sm md:text-[0.95rem] text-slate-200 mb-4">
+                        Whether you are planning a new borehole, upgrading an old system or rolling out infrastructure across multiple sites,
+                        our team is structured to support you through feasibility, design, implementation and aftercare.
+                    </p>
+                    <a href="contact.html#quote" class="inline-flex items-center gap-2 rounded-full bg-sky-500 text-slate-950 px-4 py-2 text-xs shadow-md shadow-sky-500/40 hover:bg-sky-400 transition-all duration-200">
+                        Talk to the AKO team
+                        <i class="bi bi-arrow-right-short text-lg"></i>
+                    </a>
+                </div>
+                <aside class="glass-panel rounded-3xl p-6 md:p-7 bg-slate-900/80">
+                    <h3 class="text-sm font-semibold text-slate-50 mb-2">Who We Work Best With</h3>
+                    <ul class="text-xs text-slate-200 space-y-1.5">
+                        <li>Property owners and developers planning strategic water and energy investments.</li>
+                        <li>Institutions and estates seeking reliable utilities and transparent reporting.</li>
+                        <li>Farms and agribusinesses scaling irrigation and livestock operations.</li>
+                        <li>Partners such as consultants, NGOs and financiers needing trusted implementers.</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-950 text-slate-200 border-t border-slate-800">
+        <div class="container mx-auto px-4 lg:px-0 py-10 md:py-12 grid md:grid-cols-4 gap-8 text-sm">
+            <div class="space-y-3">
+                <div class="flex items-center gap-2">
+                    <img src="assets/projects/logo footer.png" alt="AKO Water & Energy Solutions" class="h-14 w-auto" />
+                    <p class="font-semibold text-slate-50 text-sm">AKO Water &amp; Energy Solutions</p>
+                </div>
+                <p class="text-xs text-slate-400 max-w-xs">
+                    Engineering-grade borehole drilling, solar power and water systems for homes, farms, estates and institutions across Kenya.
+                </p>
+            </div>
+            <div>
+                <p class="footer-heading">Services</p>
+                <ul class="footer-list">
+                    <li><a href="services.html#borehole">Borehole Drilling &amp; Equipping</a></li>
+                    <li><a href="services.html#solar">Solar Power Systems</a></li>
+                    <li><a href="services.html#pumping">Pumping &amp; Water Systems</a></li>
+                    <li><a href="services.html#consulting">Technical Consulting</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="footer-heading">Company</p>
+                <ul class="footer-list">
+                    <li><a href="about.html">About AKO</a></li>
+                    <li><a href="projects.html">Project Case Studies</a></li>
+                    <li><a href="contact.html#quote">Request a Proposal</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="footer-heading">Contact</p>
+                <ul class="footer-list">
+                    <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+                    <li><a href="mailto:info@akowaterenergy.com">info@akowaterenergy.com</a></li>
+                    <li>Kenya-wide operations</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-slate-800 py-4 text-[0.7rem] text-slate-500 text-center">
+            &copy; <span id="yearSpan"></span> AKO Water &amp; Energy Solutions. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+

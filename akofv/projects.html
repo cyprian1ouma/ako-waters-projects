@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects &amp; Case Studies | AKO Water &amp; Energy Solutions</title>
+    <meta name="description" content="Explore selected AKO Water & Energy Solutions borehole, solar and pumping projects across Kenya. View engineering details, client challenges, designs and measurable results." />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+    <!-- Floating buttons -->
+    <div class="fixed bottom-6 right-4 z-40 flex flex-col gap-3">
+        <a href="https://wa.me/254700000000" target="_blank" rel="noopener" class="whatsapp-float inline-flex items-center justify-center rounded-full bg-emerald-500 text-white shadow-lg shadow-emerald-500/40 w-12 h-12 hover:bg-emerald-600 transition-all duration-300 scale-100">
+            <i class="bi bi-whatsapp text-2xl"></i>
+        </a>
+        <button id="backToTopBtn" class="back-to-top hidden inline-flex items-center justify-center rounded-full bg-sky-500 text-white shadow-lg shadow-sky-500/40 w-11 h-11 hover:bg-sky-600 transition-all duration-300">
+            <i class="bi bi-arrow-up-short text-2xl"></i>
+        </button>
+    </div>
+
+    <!-- TOP INFO BAR -->
+    <div class="bg-slate-900 text-slate-200 border-b border-slate-700/50 text-xs">
+        <div class="container mx-auto px-3 lg:px-0 py-2">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-2 md:gap-4">
+                <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 md:gap-5 text-[0.7rem] md:text-xs">
+                    <a href="mailto:info@ako.co.ke" class="flex items-center gap-1.5 hover:text-sky-400 transition-colors">
+                        <i class="bi bi-envelope text-sm"></i>
+                        <span>info@ako.co.ke</span>
+                    </a>
+                    <span class="hidden md:inline-flex items-center gap-1.5 text-slate-400">
+                        <i class="bi bi-clock text-sm"></i>
+                        <span>Mon - Fri: 9:00 AM - 5:00 PM</span>
+                    </span>
+                    <span class="hidden lg:inline-flex items-center gap-1.5 text-slate-400">
+                        <i class="bi bi-geo-alt text-sm"></i>
+                        <span>Mombasa</span>
+                    </span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <a href="https://wa.me/254700000000" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-7 h-7 rounded-full border border-slate-600 hover:border-emerald-500 hover:text-emerald-400 hover:bg-emerald-500/10 transition-all duration-200">
+                        <i class="bi bi-whatsapp text-sm"></i>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-7 h-7 rounded-full border border-slate-600 hover:border-sky-500 hover:text-sky-400 hover:bg-sky-500/10 transition-all duration-200">
+                        <i class="bi bi-linkedin text-sm"></i>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-7 h-7 rounded-full border border-slate-600 hover:border-blue-500 hover:text-blue-400 hover:bg-blue-500/10 transition-all duration-200">
+                        <i class="bi bi-facebook text-sm"></i>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-7 h-7 rounded-full border border-slate-600 hover:border-pink-500 hover:text-pink-400 hover:bg-pink-500/10 transition-all duration-200">
+                        <i class="bi bi-instagram text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-30 bg-slate-50/80 backdrop-blur-xl border-b border-slate-200/70">
+        <nav class="container mx-auto flex items-center justify-between py-3 px-3 lg:px-0">
+            <a href="index.html" class="flex items-center gap-2">
+                <img src="logo.png" alt="AKO Water & Energy Solutions" class="h-10 w-auto drop-shadow-sm" />
+                <div class="leading-tight">
+                    <p class="font-semibold tracking-wide text-slate-900 text-sm lg:text-base">AKO Water & Energy</p>
+                    <p class="text-xs text-sky-700 uppercase tracking-[0.2em]">Boreholes &amp; Solar</p>
+                </div>
+            </a>
+            <ul class="hidden md:flex items-center gap-5 text-sm font-medium">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="projects.html" class="nav-link-active text-sky-600">Projects</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li>
+                    <a href="contact.html#quote" class="inline-flex items-center gap-2 rounded-full bg-sky-600 text-white px-4 py-2 text-xs lg:text-sm shadow-md shadow-sky-500/40 hover:bg-sky-700 transition-all duration-200">
+                        <span>Schedule Site Survey</span>
+                        <i class="bi bi-arrow-right-short text-lg"></i>
+                    </a>
+                </li>
+            </ul>
+            <div class="md:hidden flex items-center gap-2">
+                <a href="tel:+254700000000" class="inline-flex items-center justify-center rounded-full bg-sky-600 text-white w-9 h-9 text-lg shadow-md shadow-sky-500/40">
+                    <i class="bi bi-telephone"></i>
+                </a>
+                <a href="contact.html" class="inline-flex items-center justify-center rounded-full border border-slate-300 text-slate-700 w-9 h-9 text-xl">
+                    <i class="bi bi-list"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="overflow-x-hidden">
+        <!-- Hero -->
+        <section class="relative min-h-[60vh] flex items-center text-slate-50 py-16 md:py-20 overflow-hidden">
+            <!-- Background Image -->
+            <div class="absolute inset-0 z-0">
+                <img src="assets/projects/her.jpg" alt="AKO Water & Energy Solutions" class="w-full h-full object-cover" style="object-fit: cover; height: 100%; width: 100%;" />
+                <!-- Overlay gradients -->
+                <div class="absolute inset-0 bg-gradient-to-br from-slate-900/90 via-slate-900/70 to-sky-900/80"></div>
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.35),_transparent_55%),_radial-gradient(circle_at_bottom,_rgba(34,197,94,0.18),_transparent_55%)]"></div>
+            </div>
+            <div class="relative z-10 container mx-auto px-4 lg:px-0">
+                <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+                    <div>
+                        <p class="section-kicker text-sky-200/90">Project Case Studies</p>
+                        <h1 class="section-title text-white mb-3">Real Borehole &amp; Solar Projects with Measurable Outcomes.</h1>
+                        <p class="text-sm md:text-[0.95rem] text-slate-200 max-w-2xl">
+                            Every AKO project is designed around a clear brief: secure water, stabilise power, cut running costs or improve reliability.
+                            These sample case studies show how we translate that brief into engineering decisions and long-term results.
+                        </p>
+                    </div>
+                    <div class="glass-panel rounded-3xl p-6 md:p-7 bg-slate-900/80 w-full md:w-auto md:max-w-sm">
+                        <p class="text-xs uppercase tracking-[0.25em] text-sky-300 mb-3">Filter by Project Type</p>
+                        <div class="flex flex-wrap gap-2 text-xs">
+                            <button class="px-3 py-1.5 rounded-full bg-sky-500 text-slate-950 font-semibold shadow-sm shadow-sky-500/40 project-filter" data-filter="all">All</button>
+                            <button class="px-3 py-1.5 rounded-full bg-slate-900 border border-slate-600 text-slate-100 hover:border-sky-400 project-filter" data-filter="borehole">Borehole</button>
+                            <button class="px-3 py-1.5 rounded-full bg-slate-900 border border-slate-600 text-slate-100 hover:border-sky-400 project-filter" data-filter="solar">Solar</button>
+                            <button class="px-3 py-1.5 rounded-full bg-slate-900 border border-slate-600 text-slate-100 hover:border-sky-400 project-filter" data-filter="pumping">Pumping</button>
+                        </div>
+                        <p class="mt-4 text-[0.75rem] text-slate-300">
+                            Use these filters to quickly scan examples that are closest to your own site or project brief.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Grid -->
+        <section class="py-16 md:py-20 bg-white">
+            <div class="container mx-auto px-4 lg:px-0">
+                <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+                    <!-- Project cards (clickable to detail pages) -->
+                    <article class="project-card project-item" data-type="borehole solar">
+                        <a href="project-farm-borehole.html" class="block">
+                            <div class="relative overflow-hidden rounded-t-2xl">
+                                <img src="assets/projects/bdrilling/1.jpeg" alt="Farm borehole and solar pumping system" class="project-card-thumb transition-transform duration-300 hover:scale-105" />
+                                <span class="absolute top-3 left-3 badge-light bg-sky-600/90 border-sky-300">Borehole + Solar Pumping</span>
+                                <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-white/95 text-sky-700 px-3 py-1.5 text-xs font-semibold shadow-md">
+                                    View details
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+                            <div class="p-5">
+                                <p class="text-[0.7rem] uppercase tracking-[0.25em] text-sky-600 mb-2">Agricultural | Nakuru County</p>
+                                <h2 class="text-base md:text-lg font-semibold text-slate-900 mb-2">High-Yield Farm Borehole with Solar Pumping</h2>
+                                <p class="text-xs md:text-sm text-slate-600 mb-3">
+                                    A mixed-use farm needed reliable water for irrigation, dairy units and domestic use while cutting diesel costs.
+                                    We engineered a deep borehole with solar-powered pumping, elevated storage and distribution to multiple zones.
+                                </p>
+                                <div class="flex items-center gap-2 text-xs text-sky-600 font-semibold">
+                                    <span>Read full case study</span>
+                                    <i class="bi bi-arrow-right"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="project-card project-item" data-type="solar">
+                        <a href="project-clinic-solar.html" class="block">
+                            <div class="relative overflow-hidden rounded-t-2xl">
+                                <img src="assets/projects/installation/13.jpeg" alt="Hybrid solar installation for health centre" class="project-card-thumb transition-transform duration-300 hover:scale-105" />
+                                <span class="absolute top-3 left-3 badge-light bg-amber-500/90 border-amber-300">Hybrid Solar Power</span>
+                                <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-white/95 text-sky-700 px-3 py-1.5 text-xs font-semibold shadow-md">
+                                    View details
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+                            <div class="p-5">
+                                <p class="text-[0.7rem] uppercase tracking-[0.25em] text-sky-600 mb-2">Institutional | Rural Health Centre</p>
+                                <h2 class="text-base md:text-lg font-semibold text-slate-900 mb-2">Clinic Hybrid Solar System with Battery Backup</h2>
+                                <p class="text-xs md:text-sm text-slate-600 mb-3">
+                                    A rural health centre experienced frequent grid outages, risking vaccines, lab samples and procedures.
+                                    AKO designed a hybrid solar + grid system prioritising critical cold-chain and theatre loads.
+                                </p>
+                                <div class="flex items-center gap-2 text-xs text-sky-600 font-semibold">
+                                    <span>Read full case study</span>
+                                    <i class="bi bi-arrow-right"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="project-card project-item" data-type="borehole pumping">
+                        <a href="project-estate-water.html" class="block">
+                            <div class="relative overflow-hidden rounded-t-2xl">
+                                <img src="assets/projects/test pumping/11.jpeg" alt="Estate water reticulation and storage" class="project-card-thumb transition-transform duration-300 hover:scale-105" />
+                                <span class="absolute top-3 left-3 badge-light bg-emerald-600/90 border-emerald-300">Water Reticulation</span>
+                                <span class="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-white/95 text-sky-700 px-3 py-1.5 text-xs font-semibold shadow-md">
+                                    View details
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+                            <div class="p-5">
+                                <p class="text-[0.7rem] uppercase tracking-[0.25em] text-sky-600 mb-2">Commercial | Gated Estate</p>
+                                <h2 class="text-base md:text-lg font-semibold text-slate-900 mb-2">Estate Water Security Upgrade with Dual Boreholes</h2>
+                                <p class="text-xs md:text-sm text-slate-600 mb-3">
+                                    A growing estate relied on an undersized single borehole and inconsistent municipal supply.
+                                    We engineered a dual-borehole system with elevated storage, pressure-managed distribution and redundancy.
+                                </p>
+                                <div class="flex items-center gap-2 text-xs text-sky-600 font-semibold">
+                                    <span>Read full case study</span>
+                                    <i class="bi bi-arrow-right"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-950 text-slate-200 border-t border-slate-800">
+        <div class="container mx-auto px-4 lg:px-0 py-10 md:py-12 grid md:grid-cols-4 gap-8 text-sm">
+            <div class="space-y-3">
+                <div class="flex items-center gap-2">
+                    <img src="assets/projects/logo footer.png" alt="AKO Water & Energy Solutions" class="h-14 w-auto" />
+                    <p class="font-semibold text-slate-50 text-sm">AKO Water &amp; Energy Solutions</p>
+                </div>
+                <p class="text-xs text-slate-400 max-w-xs">
+                    Engineering-grade borehole drilling, solar power and water systems for homes, farms, estates and institutions across Kenya.
+                </p>
+            </div>
+            <div>
+                <p class="footer-heading">Services</p>
+                <ul class="footer-list">
+                    <li><a href="services.html#borehole">Borehole Drilling &amp; Equipping</a></li>
+                    <li><a href="services.html#solar">Solar Power Systems</a></li>
+                    <li><a href="services.html#pumping">Pumping &amp; Water Systems</a></li>
+                    <li><a href="services.html#consulting">Technical Consulting</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="footer-heading">Company</p>
+                <ul class="footer-list">
+                    <li><a href="about.html">About AKO</a></li>
+                    <li><a href="projects.html">Project Case Studies</a></li>
+                    <li><a href="contact.html#quote">Request a Proposal</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="footer-heading">Contact</p>
+                <ul class="footer-list">
+                    <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+                    <li><a href="mailto:info@akowaterenergy.com">info@akowaterenergy.com</a></li>
+                    <li>Kenya-wide operations</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-slate-800 py-4 text-[0.7rem] text-slate-500 text-center">
+            &copy; <span id="yearSpan"></span> AKO Water &amp; Energy Solutions. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // simple filter logic
+        const filterButtons = document.querySelectorAll(".project-filter");
+        const projectItems = document.querySelectorAll(".project-item");
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener("click", () => {
+                const type = btn.getAttribute("data-filter");
+                filterButtons.forEach(b => b.classList.remove("bg-sky-500", "text-slate-950", "shadow-sky-500/40"));
+                btn.classList.add("bg-sky-500", "text-slate-950", "shadow-sky-500/40");
+
+                projectItems.forEach(item => {
+                    const itemTypes = (item.getAttribute("data-type") || "").split(" ");
+                    if (type === "all" || itemTypes.includes(type)) {
+                        item.classList.remove("hidden");
+                    } else {
+                        item.classList.add("hidden");
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
